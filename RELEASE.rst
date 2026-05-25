@@ -1,6 +1,10 @@
 Release Notes
 =============
 
+Unreleased
+----------
+* Issue 110, use setuptools for the setup script on Python 3.13.
+
 Apr 04, 2022 v 1.20
 -------------------
 * Making a new Debian distribution.
